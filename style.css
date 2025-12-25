@@ -1,0 +1,28 @@
+body {
+    background: linear-gradient(135deg, #001f3f, #003366);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.calc-container {
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    border-radius: 12px;
+    width: 370px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+input {
+    font-size: 22px;
+    height: 60px;
+    text-align: right;
+}
+
+.btn {
+    font-size: 18px;
+    padding: 15px;
+}
